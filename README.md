@@ -15,15 +15,16 @@ This skill applies structured first principles reasoning across three modes:
 ## Install
 
 ```bash
-claude plugins marketplace add siddharth-shah/first-principles-thinking
-claude plugins install first-principles-thinking@first-principles-thinking
+mkdir -p ~/.claude/skills/first-principles-thinking
+curl -o ~/.claude/skills/first-principles-thinking/SKILL.md \
+  https://raw.githubusercontent.com/siddharth-shah/first-principles-thinking/main/SKILL.md
 ```
 
-Then reload in Claude Code: `/reload-plugins`
+No restart needed — Claude Code picks it up automatically.
 
 ## Usage
 
-Invoke with `/first-principles-thinking` in Claude Code, or use natural language — the skill triggers automatically on phrases like:
+The skill triggers automatically on phrases like:
 
 - `"break this down from first principles"`
 - `"challenge my assumptions about X"`
@@ -31,6 +32,8 @@ Invoke with `/first-principles-thinking` in Claude Code, or use natural language
 - `"why does X work this way?"`
 - `"help me think through Z"`
 - `"think like Feynman / Elon Musk / Aristotle"`
+
+Or invoke directly: `/first-principles-thinking`
 
 ## Example Prompts
 
@@ -45,4 +48,4 @@ Invoke with `/first-principles-thinking` in Claude Code, or use natural language
 
 ## License
 
-MIT
+MIT — Siddharth Shah
