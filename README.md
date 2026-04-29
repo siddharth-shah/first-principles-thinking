@@ -19,7 +19,7 @@ This skill applies structured first principles reasoning across three modes:
 ```bash
 mkdir -p ~/.claude/skills
 curl -o ~/.claude/skills/first-principles-thinking.md \
-  https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/first-principles-thinking/main/SKILL.md
+  https://raw.githubusercontent.com/siddharth-shah/first-principles-thinking/main/SKILL.md
 ```
 
 ### Per-project
@@ -27,7 +27,7 @@ curl -o ~/.claude/skills/first-principles-thinking.md \
 ```bash
 mkdir -p .claude/skills
 curl -o .claude/skills/first-principles-thinking.md \
-  https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/first-principles-thinking/main/SKILL.md
+  https://raw.githubusercontent.com/siddharth-shah/first-principles-thinking/main/SKILL.md
 ```
 
 ## Usage
