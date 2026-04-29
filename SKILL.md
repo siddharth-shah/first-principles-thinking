@@ -1,4 +1,6 @@
-assumptions, understand why something is the way it is, teach or explain a concept by building it from the ground up, make better decisions by stripping away inherited wisdom, or think like Elon Musk / Aristotle / Feynman. Trigger on phrases like "first principles", "break this down", "why does X work this way", "teach me X from scratch", "challenge my assumptions about Y", "help me think through Z", or any time the user is trying to deeply understand or re-examine something rather than accept it at face value. When in doubt, use this skill — surface-level answers are almost always worse.
+---
+name: first-principles-thinking
+description: Use this skill to challenge assumptions, understand why something is the way it is, teach or explain a concept by building it from the ground up, make better decisions by stripping away inherited wisdom, or think like Elon Musk / Aristotle / Feynman. Trigger on phrases like "first principles", "break this down", "why does X work this way", "teach me X from scratch", "challenge my assumptions about Y", "help me think through Z", or any time the user is trying to deeply understand or re-examine something rather than accept it at face value. When in doubt, use this skill — surface-level answers are almost always worse.
 ---
 
 # First Principles Thinking
