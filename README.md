@@ -14,21 +14,12 @@ This skill applies structured first principles reasoning across three modes:
 
 ## Install
 
-### Global (applies to all Claude Code projects)
-
 ```bash
-mkdir -p ~/.claude/skills
-curl -o ~/.claude/skills/first-principles-thinking.md \
-  https://raw.githubusercontent.com/siddharth-shah/first-principles-thinking/main/SKILL.md
+claude plugins marketplace add siddharth-shah/first-principles-thinking
+claude plugins install first-principles-thinking@first-principles-thinking
 ```
 
-### Per-project
-
-```bash
-mkdir -p .claude/skills
-curl -o .claude/skills/first-principles-thinking.md \
-  https://raw.githubusercontent.com/siddharth-shah/first-principles-thinking/main/SKILL.md
-```
+Then reload in Claude Code: `/reload-plugins`
 
 ## Usage
 
